@@ -2,6 +2,9 @@ build/*
 !build/sim.log
 !build/baseline_passing.log
 !build/yosys_stat.log
+!build/yosys_pretechmap.log
+abc.history
 flow/
 *.vcd
 *.fst
+build/artifacts/*.gds

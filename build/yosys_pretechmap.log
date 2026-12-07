@@ -1,0 +1,944 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.67+post (git sha1 22c15a7ecd53437f18f67c72572bd693f78357ca, GNU /usr/bin/g++ 16.1.1)
+
+-- Running command `
+  read_verilog -sv rtl/icg.v rtl/pe.v rtl/systolic_array.v
+  hierarchy -top systolic_array
+  proc; opt; memory; opt
+  alumacc
+  stat
+' --
+
+1. Executing Verilog-2005 frontend: rtl/icg.v
+Parsing SystemVerilog input from `rtl/icg.v' to AST representation.
+Generating RTLIL representation for module `\icg'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: rtl/pe.v
+Parsing SystemVerilog input from `rtl/pe.v' to AST representation.
+Generating RTLIL representation for module `\pe'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: rtl/systolic_array.v
+Parsing SystemVerilog input from `rtl/systolic_array.v' to AST representation.
+Generating RTLIL representation for module `\systolic_array'.
+Warning: Replacing memory \g_skew[3].gj.vreg with list of registers. See rtl/systolic_array.v:36
+Warning: Replacing memory \g_skew[3].gj.sreg with list of registers. See rtl/systolic_array.v:35
+Warning: Replacing memory \g_skew[2].gj.vreg with list of registers. See rtl/systolic_array.v:36
+Warning: Replacing memory \g_skew[2].gj.sreg with list of registers. See rtl/systolic_array.v:35
+Warning: Replacing memory \g_skew[1].gj.vreg with list of registers. See rtl/systolic_array.v:36
+Warning: Replacing memory \g_skew[1].gj.sreg with list of registers. See rtl/systolic_array.v:35
+Successfully finished Verilog frontend.
+
+4. Executing HIERARCHY pass (managing design hierarchy).
+
+4.1. Analyzing design hierarchy..
+Top module:  \systolic_array
+Used module:     \pe
+Used module:         \icg
+Parameter \W = 8
+Parameter \ACCW = 16
+
+4.2. Executing AST frontend in derive mode using pre-parsed AST for module `\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Generating RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Reprocessing module systolic_array because instantiated module $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe has become available.
+Generating RTLIL representation for module `\systolic_array'.
+Warning: Replacing memory \g_skew[3].gj.vreg with list of registers. See rtl/systolic_array.v:36
+Warning: Replacing memory \g_skew[3].gj.sreg with list of registers. See rtl/systolic_array.v:35
+Warning: Replacing memory \g_skew[2].gj.vreg with list of registers. See rtl/systolic_array.v:36
+Warning: Replacing memory \g_skew[2].gj.sreg with list of registers. See rtl/systolic_array.v:35
+Warning: Replacing memory \g_skew[1].gj.vreg with list of registers. See rtl/systolic_array.v:36
+Warning: Replacing memory \g_skew[1].gj.sreg with list of registers. See rtl/systolic_array.v:35
+
+4.3. Analyzing design hierarchy..
+Top module:  \systolic_array
+Used module:     \pe
+Used module:         \icg
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Parameter \W = 8
+Parameter \ACCW = 16
+Found cached RTLIL representation for module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+
+4.4. Analyzing design hierarchy..
+Top module:  \systolic_array
+Used module:     $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe
+Used module:         \icg
+
+4.5. Analyzing design hierarchy..
+Top module:  \systolic_array
+Used module:     $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe
+Used module:         \icg
+Removing unused module `\pe'.
+Removed 1 unused modules.
+
+5. Executing PROC pass (convert processes to netlists).
+
+5.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+5.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$rtl/pe.v:58$50 in module $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.
+Marked 1 switch rules as full_case in process $proc$rtl/pe.v:48$48 in module $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.
+Marked 1 switch rules as full_case in process $proc$rtl/pe.v:39$46 in module $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.
+Marked 1 switch rules as full_case in process $proc$rtl/pe.v:33$44 in module $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.
+Marked 1 switch rules as full_case in process $proc$rtl/pe.v:26$41 in module $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.
+Marked 1 switch rules as full_case in process $proc$rtl/systolic_array.v:32$123 in module systolic_array.
+Marked 1 switch rules as full_case in process $proc$rtl/systolic_array.v:32$121 in module systolic_array.
+Marked 1 switch rules as full_case in process $proc$rtl/systolic_array.v:32$119 in module systolic_array.
+Marked 1 switch rules as full_case in process $proc$rtl/systolic_array.v:58$117 in module systolic_array.
+Removed a total of 0 dead cases.
+
+5.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 29 redundant assignments.
+Promoted 60 assignments to connections.
+
+5.4. Executing PROC_INIT pass (extract init attributes).
+
+5.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \rst_n in `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.$proc$rtl/pe.v:58$50'.
+Found async reset \rst_n in `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.$proc$rtl/pe.v:48$48'.
+Found async reset \rst_n in `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.$proc$rtl/pe.v:39$46'.
+Found async reset \rst_n in `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.$proc$rtl/pe.v:33$44'.
+Found async reset \rst_n in `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.$proc$rtl/pe.v:26$41'.
+Found async reset \rst_n in `\systolic_array.$proc$rtl/systolic_array.v:32$123'.
+Found async reset \rst_n in `\systolic_array.$proc$rtl/systolic_array.v:32$121'.
+Found async reset \rst_n in `\systolic_array.$proc$rtl/systolic_array.v:32$119'.
+Found async reset \rst_n in `\systolic_array.$proc$rtl/systolic_array.v:58$117'.
+
+5.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~3 debug messages>
+
+5.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.$proc$rtl/pe.v:58$50'.
+     1/2: $0\psum_valid_out[0:0]
+     2/2: $0\psum_out[15:0]
+Creating decoders for process `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.$proc$rtl/pe.v:48$48'.
+     1/2: $0\valid_d1[0:0]
+     2/2: $0\psum_delay[15:0]
+Creating decoders for process `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.$proc$rtl/pe.v:39$46'.
+     1/1: $0\act_out[7:0]
+Creating decoders for process `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.$proc$rtl/pe.v:33$44'.
+     1/1: $0\w_reg[7:0]
+Creating decoders for process `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.$proc$rtl/pe.v:26$41'.
+     1/1: $0\mult_reg[15:0]
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:103$180'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:102$179'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:101$178'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:103$177'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:102$176'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:101$175'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:103$174'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:102$173'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:101$172'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:103$171'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:102$170'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:101$169'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:103$168'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:102$167'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:101$166'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:103$165'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:102$164'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:101$163'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:103$162'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:102$161'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:101$160'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:103$159'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:102$158'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:101$157'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:103$156'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:102$155'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:101$154'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:103$153'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:102$152'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:101$151'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:103$150'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:102$149'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:101$148'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:103$147'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:102$146'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:101$145'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:103$144'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:102$143'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:101$142'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:103$141'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:102$140'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:101$139'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:103$138'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:102$137'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:101$136'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:103$135'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:102$134'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:101$133'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:48$132'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:47$131'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:48$130'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:47$129'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:48$128'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:47$127'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:27$126'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:26$125'.
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:32$123'.
+     1/13: $5\k[31:0]
+     2/13: $0\g_skew[3].gj.vreg[5][0:0]
+     3/13: $0\g_skew[3].gj.sreg[5][7:0]
+     4/13: $0\g_skew[3].gj.vreg[4][0:0]
+     5/13: $0\g_skew[3].gj.sreg[4][7:0]
+     6/13: $0\g_skew[3].gj.vreg[3][0:0]
+     7/13: $0\g_skew[3].gj.sreg[3][7:0]
+     8/13: $0\g_skew[3].gj.vreg[2][0:0]
+     9/13: $0\g_skew[3].gj.sreg[2][7:0]
+    10/13: $0\g_skew[3].gj.vreg[1][0:0]
+    11/13: $0\g_skew[3].gj.sreg[1][7:0]
+    12/13: $0\g_skew[3].gj.vreg[0][0:0]
+    13/13: $0\g_skew[3].gj.sreg[0][7:0]
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:32$121'.
+     1/9: $3\k[31:0]
+     2/9: $0\g_skew[2].gj.vreg[3][0:0]
+     3/9: $0\g_skew[2].gj.sreg[3][7:0]
+     4/9: $0\g_skew[2].gj.vreg[2][0:0]
+     5/9: $0\g_skew[2].gj.sreg[2][7:0]
+     6/9: $0\g_skew[2].gj.vreg[1][0:0]
+     7/9: $0\g_skew[2].gj.sreg[1][7:0]
+     8/9: $0\g_skew[2].gj.vreg[0][0:0]
+     9/9: $0\g_skew[2].gj.sreg[0][7:0]
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:32$119'.
+     1/5: $1\k[31:0]
+     2/5: $0\g_skew[1].gj.vreg[1][0:0]
+     3/5: $0\g_skew[1].gj.sreg[1][7:0]
+     4/5: $0\g_skew[1].gj.vreg[0][0:0]
+     5/5: $0\g_skew[1].gj.sreg[0][7:0]
+Creating decoders for process `\systolic_array.$proc$rtl/systolic_array.v:58$117'.
+     1/1: $0\row_vld_sr[3:0]
+Creating decoders for process `\icg.$proc$rtl/icg.v:6$1'.
+
+5.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\systolic_array.\psum_v[15]' from process `\systolic_array.$proc$rtl/systolic_array.v:103$180'.
+No latch inferred for signal `\systolic_array.\psum_w[15]' from process `\systolic_array.$proc$rtl/systolic_array.v:102$179'.
+No latch inferred for signal `\systolic_array.\act_w[15]' from process `\systolic_array.$proc$rtl/systolic_array.v:101$178'.
+No latch inferred for signal `\systolic_array.\psum_v[14]' from process `\systolic_array.$proc$rtl/systolic_array.v:103$177'.
+No latch inferred for signal `\systolic_array.\psum_w[14]' from process `\systolic_array.$proc$rtl/systolic_array.v:102$176'.
+No latch inferred for signal `\systolic_array.\act_w[14]' from process `\systolic_array.$proc$rtl/systolic_array.v:101$175'.
+No latch inferred for signal `\systolic_array.\psum_v[13]' from process `\systolic_array.$proc$rtl/systolic_array.v:103$174'.
+No latch inferred for signal `\systolic_array.\psum_w[13]' from process `\systolic_array.$proc$rtl/systolic_array.v:102$173'.
+No latch inferred for signal `\systolic_array.\act_w[13]' from process `\systolic_array.$proc$rtl/systolic_array.v:101$172'.
+No latch inferred for signal `\systolic_array.\psum_v[12]' from process `\systolic_array.$proc$rtl/systolic_array.v:103$171'.
+No latch inferred for signal `\systolic_array.\psum_w[12]' from process `\systolic_array.$proc$rtl/systolic_array.v:102$170'.
+No latch inferred for signal `\systolic_array.\act_w[12]' from process `\systolic_array.$proc$rtl/systolic_array.v:101$169'.
+No latch inferred for signal `\systolic_array.\psum_v[11]' from process `\systolic_array.$proc$rtl/systolic_array.v:103$168'.
+No latch inferred for signal `\systolic_array.\psum_w[11]' from process `\systolic_array.$proc$rtl/systolic_array.v:102$167'.
+No latch inferred for signal `\systolic_array.\act_w[11]' from process `\systolic_array.$proc$rtl/systolic_array.v:101$166'.
+No latch inferred for signal `\systolic_array.\psum_v[10]' from process `\systolic_array.$proc$rtl/systolic_array.v:103$165'.
+No latch inferred for signal `\systolic_array.\psum_w[10]' from process `\systolic_array.$proc$rtl/systolic_array.v:102$164'.
+No latch inferred for signal `\systolic_array.\act_w[10]' from process `\systolic_array.$proc$rtl/systolic_array.v:101$163'.
+No latch inferred for signal `\systolic_array.\psum_v[9]' from process `\systolic_array.$proc$rtl/systolic_array.v:103$162'.
+No latch inferred for signal `\systolic_array.\psum_w[9]' from process `\systolic_array.$proc$rtl/systolic_array.v:102$161'.
+No latch inferred for signal `\systolic_array.\act_w[9]' from process `\systolic_array.$proc$rtl/systolic_array.v:101$160'.
+No latch inferred for signal `\systolic_array.\psum_v[8]' from process `\systolic_array.$proc$rtl/systolic_array.v:103$159'.
+No latch inferred for signal `\systolic_array.\psum_w[8]' from process `\systolic_array.$proc$rtl/systolic_array.v:102$158'.
+No latch inferred for signal `\systolic_array.\act_w[8]' from process `\systolic_array.$proc$rtl/systolic_array.v:101$157'.
+No latch inferred for signal `\systolic_array.\psum_v[7]' from process `\systolic_array.$proc$rtl/systolic_array.v:103$156'.
+No latch inferred for signal `\systolic_array.\psum_w[7]' from process `\systolic_array.$proc$rtl/systolic_array.v:102$155'.
+No latch inferred for signal `\systolic_array.\act_w[7]' from process `\systolic_array.$proc$rtl/systolic_array.v:101$154'.
+No latch inferred for signal `\systolic_array.\psum_v[6]' from process `\systolic_array.$proc$rtl/systolic_array.v:103$153'.
+No latch inferred for signal `\systolic_array.\psum_w[6]' from process `\systolic_array.$proc$rtl/systolic_array.v:102$152'.
+No latch inferred for signal `\systolic_array.\act_w[6]' from process `\systolic_array.$proc$rtl/systolic_array.v:101$151'.
+No latch inferred for signal `\systolic_array.\psum_v[5]' from process `\systolic_array.$proc$rtl/systolic_array.v:103$150'.
+No latch inferred for signal `\systolic_array.\psum_w[5]' from process `\systolic_array.$proc$rtl/systolic_array.v:102$149'.
+No latch inferred for signal `\systolic_array.\act_w[5]' from process `\systolic_array.$proc$rtl/systolic_array.v:101$148'.
+No latch inferred for signal `\systolic_array.\psum_v[4]' from process `\systolic_array.$proc$rtl/systolic_array.v:103$147'.
+No latch inferred for signal `\systolic_array.\psum_w[4]' from process `\systolic_array.$proc$rtl/systolic_array.v:102$146'.
+No latch inferred for signal `\systolic_array.\act_w[4]' from process `\systolic_array.$proc$rtl/systolic_array.v:101$145'.
+No latch inferred for signal `\systolic_array.\psum_v[3]' from process `\systolic_array.$proc$rtl/systolic_array.v:103$144'.
+No latch inferred for signal `\systolic_array.\psum_w[3]' from process `\systolic_array.$proc$rtl/systolic_array.v:102$143'.
+No latch inferred for signal `\systolic_array.\act_w[3]' from process `\systolic_array.$proc$rtl/systolic_array.v:101$142'.
+No latch inferred for signal `\systolic_array.\psum_v[2]' from process `\systolic_array.$proc$rtl/systolic_array.v:103$141'.
+No latch inferred for signal `\systolic_array.\psum_w[2]' from process `\systolic_array.$proc$rtl/systolic_array.v:102$140'.
+No latch inferred for signal `\systolic_array.\act_w[2]' from process `\systolic_array.$proc$rtl/systolic_array.v:101$139'.
+No latch inferred for signal `\systolic_array.\psum_v[1]' from process `\systolic_array.$proc$rtl/systolic_array.v:103$138'.
+No latch inferred for signal `\systolic_array.\psum_w[1]' from process `\systolic_array.$proc$rtl/systolic_array.v:102$137'.
+No latch inferred for signal `\systolic_array.\act_w[1]' from process `\systolic_array.$proc$rtl/systolic_array.v:101$136'.
+No latch inferred for signal `\systolic_array.\psum_v[0]' from process `\systolic_array.$proc$rtl/systolic_array.v:103$135'.
+No latch inferred for signal `\systolic_array.\psum_w[0]' from process `\systolic_array.$proc$rtl/systolic_array.v:102$134'.
+No latch inferred for signal `\systolic_array.\act_w[0]' from process `\systolic_array.$proc$rtl/systolic_array.v:101$133'.
+No latch inferred for signal `\systolic_array.\act_col_v[3]' from process `\systolic_array.$proc$rtl/systolic_array.v:48$132'.
+No latch inferred for signal `\systolic_array.\act_col[3]' from process `\systolic_array.$proc$rtl/systolic_array.v:47$131'.
+No latch inferred for signal `\systolic_array.\act_col_v[2]' from process `\systolic_array.$proc$rtl/systolic_array.v:48$130'.
+No latch inferred for signal `\systolic_array.\act_col[2]' from process `\systolic_array.$proc$rtl/systolic_array.v:47$129'.
+No latch inferred for signal `\systolic_array.\act_col_v[1]' from process `\systolic_array.$proc$rtl/systolic_array.v:48$128'.
+No latch inferred for signal `\systolic_array.\act_col[1]' from process `\systolic_array.$proc$rtl/systolic_array.v:47$127'.
+No latch inferred for signal `\systolic_array.\act_col_v[0]' from process `\systolic_array.$proc$rtl/systolic_array.v:27$126'.
+No latch inferred for signal `\systolic_array.\act_col[0]' from process `\systolic_array.$proc$rtl/systolic_array.v:26$125'.
+
+5.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.\psum_out' using process `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.$proc$rtl/pe.v:58$50'.
+  created $adff cell `$procdff$191' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.\psum_valid_out' using process `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.$proc$rtl/pe.v:58$50'.
+  created $adff cell `$procdff$196' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.\psum_delay' using process `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.$proc$rtl/pe.v:48$48'.
+  created $adff cell `$procdff$201' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.\valid_d1' using process `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.$proc$rtl/pe.v:48$48'.
+  created $adff cell `$procdff$206' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.\act_out' using process `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.$proc$rtl/pe.v:39$46'.
+  created $adff cell `$procdff$211' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.\w_reg' using process `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.$proc$rtl/pe.v:33$44'.
+  created $adff cell `$procdff$216' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.\mult_reg' using process `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.$proc$rtl/pe.v:26$41'.
+  created $adff cell `$procdff$221' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\k' using process `\systolic_array.$proc$rtl/systolic_array.v:32$123'.
+  created $adff cell `$procdff$226' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\g_skew[3].gj.sreg[0]' using process `\systolic_array.$proc$rtl/systolic_array.v:32$123'.
+  created $adff cell `$procdff$231' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\g_skew[3].gj.sreg[1]' using process `\systolic_array.$proc$rtl/systolic_array.v:32$123'.
+  created $adff cell `$procdff$236' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\g_skew[3].gj.sreg[2]' using process `\systolic_array.$proc$rtl/systolic_array.v:32$123'.
+  created $adff cell `$procdff$241' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\g_skew[3].gj.sreg[3]' using process `\systolic_array.$proc$rtl/systolic_array.v:32$123'.
+  created $adff cell `$procdff$246' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\g_skew[3].gj.sreg[4]' using process `\systolic_array.$proc$rtl/systolic_array.v:32$123'.
+  created $adff cell `$procdff$251' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\g_skew[3].gj.sreg[5]' using process `\systolic_array.$proc$rtl/systolic_array.v:32$123'.
+  created $adff cell `$procdff$256' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\g_skew[3].gj.vreg[0]' using process `\systolic_array.$proc$rtl/systolic_array.v:32$123'.
+  created $adff cell `$procdff$261' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\g_skew[3].gj.vreg[1]' using process `\systolic_array.$proc$rtl/systolic_array.v:32$123'.
+  created $adff cell `$procdff$266' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\g_skew[3].gj.vreg[2]' using process `\systolic_array.$proc$rtl/systolic_array.v:32$123'.
+  created $adff cell `$procdff$271' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\g_skew[3].gj.vreg[3]' using process `\systolic_array.$proc$rtl/systolic_array.v:32$123'.
+  created $adff cell `$procdff$276' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\g_skew[3].gj.vreg[4]' using process `\systolic_array.$proc$rtl/systolic_array.v:32$123'.
+  created $adff cell `$procdff$281' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\g_skew[3].gj.vreg[5]' using process `\systolic_array.$proc$rtl/systolic_array.v:32$123'.
+  created $adff cell `$procdff$286' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\k' using process `\systolic_array.$proc$rtl/systolic_array.v:32$121'.
+  created $adff cell `$procdff$291' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\g_skew[2].gj.sreg[0]' using process `\systolic_array.$proc$rtl/systolic_array.v:32$121'.
+  created $adff cell `$procdff$296' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\g_skew[2].gj.sreg[1]' using process `\systolic_array.$proc$rtl/systolic_array.v:32$121'.
+  created $adff cell `$procdff$301' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\g_skew[2].gj.sreg[2]' using process `\systolic_array.$proc$rtl/systolic_array.v:32$121'.
+  created $adff cell `$procdff$306' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\g_skew[2].gj.sreg[3]' using process `\systolic_array.$proc$rtl/systolic_array.v:32$121'.
+  created $adff cell `$procdff$311' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\g_skew[2].gj.vreg[0]' using process `\systolic_array.$proc$rtl/systolic_array.v:32$121'.
+  created $adff cell `$procdff$316' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\g_skew[2].gj.vreg[1]' using process `\systolic_array.$proc$rtl/systolic_array.v:32$121'.
+  created $adff cell `$procdff$321' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\g_skew[2].gj.vreg[2]' using process `\systolic_array.$proc$rtl/systolic_array.v:32$121'.
+  created $adff cell `$procdff$326' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\g_skew[2].gj.vreg[3]' using process `\systolic_array.$proc$rtl/systolic_array.v:32$121'.
+  created $adff cell `$procdff$331' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\k' using process `\systolic_array.$proc$rtl/systolic_array.v:32$119'.
+  created $adff cell `$procdff$336' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\g_skew[1].gj.sreg[0]' using process `\systolic_array.$proc$rtl/systolic_array.v:32$119'.
+  created $adff cell `$procdff$341' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\g_skew[1].gj.sreg[1]' using process `\systolic_array.$proc$rtl/systolic_array.v:32$119'.
+  created $adff cell `$procdff$346' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\g_skew[1].gj.vreg[0]' using process `\systolic_array.$proc$rtl/systolic_array.v:32$119'.
+  created $adff cell `$procdff$351' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\g_skew[1].gj.vreg[1]' using process `\systolic_array.$proc$rtl/systolic_array.v:32$119'.
+  created $adff cell `$procdff$356' with positive edge clock and positive level reset.
+Creating register for signal `\systolic_array.\row_vld_sr' using process `\systolic_array.$proc$rtl/systolic_array.v:58$117'.
+  created $adff cell `$procdff$361' with positive edge clock and positive level reset.
+Creating register for signal `\icg.\en_latch' using process `\icg.$proc$rtl/icg.v:6$1'.
+  created $dff cell `$procdff$362' with negative edge clock.
+
+5.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+5.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.$proc$rtl/pe.v:58$50'.
+Removing empty process `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.$proc$rtl/pe.v:58$50'.
+Found and cleaned up 1 empty switch in `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.$proc$rtl/pe.v:48$48'.
+Removing empty process `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.$proc$rtl/pe.v:48$48'.
+Removing empty process `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.$proc$rtl/pe.v:39$46'.
+Found and cleaned up 1 empty switch in `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.$proc$rtl/pe.v:33$44'.
+Removing empty process `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.$proc$rtl/pe.v:33$44'.
+Removing empty process `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.$proc$rtl/pe.v:26$41'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:103$180'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:102$179'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:101$178'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:103$177'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:102$176'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:101$175'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:103$174'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:102$173'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:101$172'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:103$171'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:102$170'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:101$169'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:103$168'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:102$167'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:101$166'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:103$165'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:102$164'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:101$163'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:103$162'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:102$161'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:101$160'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:103$159'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:102$158'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:101$157'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:103$156'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:102$155'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:101$154'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:103$153'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:102$152'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:101$151'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:103$150'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:102$149'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:101$148'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:103$147'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:102$146'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:101$145'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:103$144'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:102$143'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:101$142'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:103$141'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:102$140'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:101$139'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:103$138'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:102$137'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:101$136'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:103$135'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:102$134'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:101$133'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:48$132'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:47$131'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:48$130'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:47$129'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:48$128'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:47$127'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:27$126'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:26$125'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:32$123'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:32$121'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:32$119'.
+Removing empty process `systolic_array.$proc$rtl/systolic_array.v:58$117'.
+Removing empty process `icg.$proc$rtl/icg.v:6$1'.
+Cleaned up 3 empty switches.
+
+5.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.
+<suppressed ~15 debug messages>
+Optimizing module systolic_array.
+<suppressed ~56 debug messages>
+Optimizing module icg.
+
+6. Executing OPT pass (performing simple optimizations).
+
+6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.
+Optimizing module systolic_array.
+Optimizing module icg.
+
+6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Computing hashes of 29 cells of `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Finding duplicate cells in `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Computing hashes of 19 cells of `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Finding duplicate cells in `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+<suppressed ~30 debug messages>
+Finding identical cells in module `\systolic_array'.
+Computing hashes of 76 cells of `\systolic_array'.
+Finding duplicate cells in `\systolic_array'.
+Computing hashes of 44 cells of `\systolic_array'.
+Finding duplicate cells in `\systolic_array'.
+Computing hashes of 42 cells of `\systolic_array'.
+Finding duplicate cells in `\systolic_array'.
+Computing hashes of 41 cells of `\systolic_array'.
+Finding duplicate cells in `\systolic_array'.
+Computing hashes of 40 cells of `\systolic_array'.
+Finding duplicate cells in `\systolic_array'.
+<suppressed ~108 debug messages>
+Finding identical cells in module `\icg'.
+Computing hashes of 2 cells of `\icg'.
+Finding duplicate cells in `\icg'.
+Removed a total of 46 cells.
+
+6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \systolic_array..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \icg..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~12 debug messages>
+
+6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.
+  Optimizing cells in module \systolic_array.
+  Optimizing cells in module \icg.
+Performed a total of 0 changes.
+
+6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Computing hashes of 19 cells of `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Finding duplicate cells in `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Finding identical cells in module `\systolic_array'.
+Computing hashes of 40 cells of `\systolic_array'.
+Finding duplicate cells in `\systolic_array'.
+Finding identical cells in module `\icg'.
+Computing hashes of 2 cells of `\icg'.
+Finding duplicate cells in `\icg'.
+Removed a total of 0 cells.
+
+6.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$216 ($adff) from module $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe (D = \w_in, Q = \w_reg).
+Adding EN signal on $procdff$201 ($adff) from module $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe (D = \psum_in, Q = \psum_delay).
+Adding EN signal on $procdff$191 ($adff) from module $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe (D = $add$rtl/pe.v:63$52_Y, Q = \psum_out).
+Setting constant 0-bit at position 0 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 1-bit at position 1 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 2 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 3 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 4 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 5 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 6 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 7 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 8 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 9 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 10 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 11 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 12 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 13 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 14 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 15 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 16 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 17 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 18 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 19 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 20 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 21 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 22 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 23 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 24 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 25 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 26 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 27 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 28 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 29 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 30 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 31 on $procdff$336 ($adff) from module systolic_array.
+Setting constant 0-bit at position 0 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 1 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 1-bit at position 2 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 3 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 4 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 5 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 6 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 7 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 8 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 9 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 10 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 11 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 12 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 13 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 14 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 15 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 16 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 17 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 18 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 19 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 20 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 21 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 22 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 23 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 24 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 25 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 26 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 27 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 28 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 29 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 30 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 31 on $procdff$291 ($adff) from module systolic_array.
+Setting constant 0-bit at position 0 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 1-bit at position 1 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 1-bit at position 2 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 3 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 4 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 5 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 6 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 7 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 8 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 9 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 10 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 11 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 12 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 13 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 14 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 15 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 16 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 17 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 18 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 19 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 20 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 21 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 22 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 23 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 24 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 25 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 26 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 27 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 28 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 29 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 30 on $procdff$226 ($adff) from module systolic_array.
+Setting constant 0-bit at position 31 on $procdff$226 ($adff) from module systolic_array.
+
+6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe..
+Finding unused cells or wires in module \systolic_array..
+Finding unused cells or wires in module \icg..
+Removed 13 unused cells and 265 unused wires.
+<suppressed ~31 debug messages>
+
+6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.
+Optimizing module systolic_array.
+Optimizing module icg.
+
+6.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \systolic_array..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \icg..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~6 debug messages>
+
+6.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.
+  Optimizing cells in module \systolic_array.
+  Optimizing cells in module \icg.
+Performed a total of 0 changes.
+
+6.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Computing hashes of 14 cells of `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Finding duplicate cells in `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Finding identical cells in module `\systolic_array'.
+Computing hashes of 29 cells of `\systolic_array'.
+Finding duplicate cells in `\systolic_array'.
+Finding identical cells in module `\icg'.
+Computing hashes of 2 cells of `\icg'.
+Finding duplicate cells in `\icg'.
+Removed a total of 0 cells.
+
+6.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe..
+Finding unused cells or wires in module \systolic_array..
+Finding unused cells or wires in module \icg..
+
+6.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.
+Optimizing module systolic_array.
+Optimizing module icg.
+
+6.16. Finished fast OPT passes. (There is nothing left to do.)
+
+7. Executing MEMORY pass.
+
+7.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+7.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+7.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+7.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+7.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe..
+Finding unused cells or wires in module \systolic_array..
+Finding unused cells or wires in module \icg..
+
+7.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+7.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+7.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe..
+Finding unused cells or wires in module \systolic_array..
+Finding unused cells or wires in module \icg..
+
+7.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+7.11. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+8. Executing OPT pass (performing simple optimizations).
+
+8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.
+Optimizing module systolic_array.
+Optimizing module icg.
+
+8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Computing hashes of 14 cells of `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Finding duplicate cells in `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Finding identical cells in module `\systolic_array'.
+Computing hashes of 29 cells of `\systolic_array'.
+Finding duplicate cells in `\systolic_array'.
+Finding identical cells in module `\icg'.
+Computing hashes of 2 cells of `\icg'.
+Finding duplicate cells in `\icg'.
+Removed a total of 0 cells.
+
+8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \systolic_array..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \icg..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~6 debug messages>
+
+8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.
+  Optimizing cells in module \systolic_array.
+  Optimizing cells in module \icg.
+Performed a total of 0 changes.
+
+8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Computing hashes of 14 cells of `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Finding duplicate cells in `$paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe'.
+Finding identical cells in module `\systolic_array'.
+Computing hashes of 29 cells of `\systolic_array'.
+Finding duplicate cells in `\systolic_array'.
+Finding identical cells in module `\icg'.
+Computing hashes of 2 cells of `\icg'.
+Finding duplicate cells in `\icg'.
+Removed a total of 0 cells.
+
+8.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe..
+Finding unused cells or wires in module \systolic_array..
+Finding unused cells or wires in module \icg..
+
+8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe.
+Optimizing module systolic_array.
+Optimizing module icg.
+
+8.9. Finished fast OPT passes. (There is nothing left to do.)
+
+9. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe:
+  creating $macc model for $add$rtl/pe.v:63$52 ($add).
+  creating $macc model for $mul$rtl/pe.v:19$40 ($mul).
+  creating $alu model for $macc $add$rtl/pe.v:63$52.
+  creating $macc cell for $mul$rtl/pe.v:19$40: $auto$alumacc.cc:382:replace_macc$366
+  creating $alu cell for $add$rtl/pe.v:63$52: $auto$alumacc.cc:512:replace_alu$367
+  created 1 $alu and 1 $macc cells.
+Extracting $alu and $macc cells in module systolic_array:
+  created 0 $alu and 0 $macc cells.
+Extracting $alu and $macc cells in module icg:
+  created 0 $alu and 0 $macc cells.
+
+10. Printing statistics.
+
+=== $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       23 wires
+      200 wire bits
+       20 public wires
+      152 public wire bits
+       10 ports
+       61 port bits
+       13 cells
+        4   $adff
+        3   $adffe
+        1   $alu
+        1   $macc_v2
+        3   $mux
+        1   $reduce_bool
+        1 submodules
+        1   icg
+
+=== systolic_array ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      124 wires
+     1201 wire bits
+      124 public wires
+     1201 public wire bits
+        8 ports
+      232 port bits
+       13 cells
+       13   $adff
+       16 submodules
+       16   $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe
+
+=== icg ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+        4 wire bits
+        4 public wires
+        4 public wire bits
+        3 ports
+        3 port bits
+        2 cells
+        1   $and
+        1   $dff
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+      253 systolic_array
+       13 $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe
+        2   icg
+
+        +----------Count including submodules.
+        | 
+      556 wires
+     4465 wire bits
+      508 public wires
+     3697 public wire bits
+      216 ports
+     1256 port bits
+        - memories
+        - memory bits
+        - processes
+      253 cells
+       77   $adff
+       48   $adffe
+       16   $alu
+       16   $and
+       16   $dff
+       16   $macc_v2
+       48   $mux
+       16   $reduce_bool
+       16 submodules
+       16   $paramod$6a7c1caf3d3b7408f8133397dd6301a825b3b634\pe
+
+Warnings: 6 unique messages, 12 total
+End of script. Logfile hash: c9b1dc9170, time: 0.05s, user: 0.05s, system: 0.01s, MEM: 16.16 MB peak
+Yosys 0.67+post (git sha1 22c15a7ecd53437f18f67c72572bd693f78357ca, GNU /usr/bin/g++ 16.1.1)
+Time spent: 55% 4x read_verilog (0 sec), 21% 1x hierarchy (0 sec), ...
