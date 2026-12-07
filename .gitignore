@@ -1,0 +1,7 @@
+build/
+flow/
+*.vcd
+*.fst
+*.log
+!build/sim.log
+!build/baseline_passing.log
