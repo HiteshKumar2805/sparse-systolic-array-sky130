@@ -10,4 +10,3 @@ export CORE_AREA        = 10 10 390 390
 export CLOCK_PORT       = clk
 export CLOCK_PERIOD     = 10.0
 export SYNTH_HDL_FILES  = $(VERILOG_FILES)
-export SYNTH_EXTRA_ARGS = -DSYNTHESIS
