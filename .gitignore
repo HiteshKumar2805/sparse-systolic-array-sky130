@@ -1,7 +1,7 @@
-build/
+build/*
+!build/sim.log
+!build/baseline_passing.log
+!build/yosys_stat.log
 flow/
 *.vcd
 *.fst
-*.log
-!build/sim.log
-!build/baseline_passing.log
