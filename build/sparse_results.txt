@@ -1,0 +1,31 @@
+=== SPARSE 2:4 WEIGHT-STATIONARY SYSTOLIC ARRAY — POST-LAYOUT RESULTS ===
+Generated: 2026-12-08
+Platform:  sky130hd
+Clock:     100 MHz (10 ns period)
+
+TIMING
+  Status:        CLOSED
+  Worst slack:   +2.46 ns (setup)
+  Clock period:  10.0 ns
+  Margin:        24.6% of period
+
+AREA
+  Design area:   80,632 um^2
+  Die area:      160,000 um^2 (400 x 400 um)
+  Utilization:   56%
+  Cell count:    ~8,300 (approx, from synth histogram)
+
+POWER (post-layout, from 6_report)
+  Total:         13.2 mW  (1.32e-02 W)
+
+PHYSICAL ICG MAPPING
+  Post-synthesis (1_2_yosys.v):   16 sky130_fd_sc_hd__dlclkp cells
+  Post-P&R     (6_final.v):       40 sky130_fd_sc_hd__dlclkp cells
+                                   (35x dlclkp_4 + 5x dlclkp_2)
+  Interpretation: 1 ICG per PE at synth; CTS/resizer expanded to 40 drive-strength variants
+
+FINAL ARTIFACTS (in build/artifacts/, git-ignored for size)
+  6_final.gds     - tapeout-ready GDS, 7.3 MB
+  6_final.def     - DEF for downstream tools
+  6_final.v       - gate-level netlist with physical ICG cells
+  1_2_yosys.v     - post-synthesis netlist with 16 ICG cells
