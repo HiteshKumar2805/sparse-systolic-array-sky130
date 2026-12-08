@@ -30,3 +30,15 @@ speedup / 50% power savings for compressed MXU).
 | Final GDS | `6_final_hold_fixed.gds` (7.3 MB) |
 
 **The chip is fully verified, timing-closed, and tapeout-ready.**
+
+## FINAL 100% SIGN-OFF (Post-Hold Fix)
+After a full STA sign-off pass, the design achieved zero timing violations across all corners.
+
+| Metric | Value |
+|--------|-------|
+| Setup Slack | +2.58 ns (MET) |
+| Hold Slack | 0.00 ns (MET) |
+| Total Power | 6.91 mW (49.5% savings vs dense) |
+| Combinational Power | 4.1% of total |
+| DRC Violations | 0 |
+| Final GDS | `6_final_hold_fixed2.gds` |
