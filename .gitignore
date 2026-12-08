@@ -8,3 +8,5 @@ flow/
 *.vcd
 *.fst
 build/artifacts/*.gds
+flow_out/
+rtl/icg_behavioral.v.bak
