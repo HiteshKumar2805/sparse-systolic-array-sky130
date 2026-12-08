@@ -38,6 +38,10 @@ module tb_systolic_array;
     reg [7:0]  comp_w1_exp [0:3];
 
     initial begin
+        $dumpfile("build/dump.vcd");
+        $dumpvars(0, tb_systolic_array);
+    end
+    initial begin
         clk = 0; rst_n = 0; load = 0;
         w_in = 0; meta_in = 0; act_in = 0; act_valid_in = 0;
         C_done = 0; errors = 0;

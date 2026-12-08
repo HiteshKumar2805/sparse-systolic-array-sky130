@@ -1,15 +1,24 @@
+VCD info: dumpfile build/dump.vcd opened for output.
 Golden C[0] = 23
 Golden C[1] = 20
 Golden C[2] = 13
 Golden C[3] = 44
+
+=== Internal compression check ===
+Row 0: comp_meta=010 (exp 010), w0=3 (exp 3), w1=5 (exp 5)
+Row 1: comp_meta=011 (exp 011), w0=7 (exp 7), w1=2 (exp 2)
+Row 2: comp_meta=001 (exp 001), w0=1 (exp 1), w1=4 (exp 4)
+Row 3: comp_meta=100 (exp 100), w0=6 (exp 6), w1=8 (exp 8)
 Cycle 6: captured C[0] = 23
 Cycle 7: captured C[1] = 20
 Cycle 8: captured C[2] = 13
 Cycle 9: captured C[3] = 44
+
+=== Final output check ===
 PASS: C[0] = 23
 PASS: C[1] = 20
 PASS: C[2] = 13
 PASS: C[3] = 44
 
 === ALL TESTS PASSED ===
-tb/tb_systolic_array.v:92: $finish called at 170000 (1ps)
+tb/tb_systolic_array.v:149: $finish called at 170000 (1ps)
