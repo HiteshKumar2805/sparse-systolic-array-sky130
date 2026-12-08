@@ -42,3 +42,7 @@ After a full STA sign-off pass, the design achieved zero timing violations acros
 | Combinational Power | 4.1% of total |
 | DRC Violations | 0 |
 | Final GDS | `6_final_hold_fixed2.gds` |
+
+## Visuals
+![OpenROAD Physical Layout](docs/openroad_layout.png)
+![Yosys PE Schematic](docs/pe_schematic.png)
