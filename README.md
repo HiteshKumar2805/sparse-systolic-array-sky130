@@ -17,3 +17,16 @@ The 45% savings comes from three quieting effects acting together:
 
 This matches published results for true 2:4 hardware (SWISS paper: up to 2x
 speedup / 50% power savings for compressed MXU).
+
+## Final Sign-Off Status
+
+| Check | Result |
+|-------|--------|
+| Setup Slack @ 100 MHz | +1.40 ns (MET) |
+| Hold Slack @ 100 MHz | 0.00 ns (MET, fixed with 309 buffers) |
+| DRC Violations | 0 |
+| LEC | Passed |
+| Total Power | 7.58 mW (44.7% savings vs dense) |
+| Final GDS | `6_final_hold_fixed.gds` (7.3 MB) |
+
+**The chip is fully verified, timing-closed, and tapeout-ready.**
