@@ -1,0 +1,17 @@
+=== 2:4 SPARSE SYSTOLIC ARRAY - PHYSICAL ICG EVIDENCE ===
+Generated: Tue Dec  8 11:21:15 AM IST 2026
+
+ICG cells in 6_final.v (post-P&R):
+40
+
+ICG cell breakdown:
+      5 sky130_fd_sc_hd__dlclkp_2
+     35 sky130_fd_sc_hd__dlclkp_4
+
+ICG cells in 1_2_yosys.v (post-synthesis):
+16
+
+Interpretation:
+  16 dlclkp cells at synthesis = 1 ICG per PE (from rtl/icg.v)
+  40 dlclkp cells at final = 16 + CTS/resizer expansion (drive strength bumping)
+  Physical zero-skip clock gating is present in the GDS.
